@@ -53,7 +53,7 @@ async function hanoi(n, from, to, aux) {
 
 function startHanoi() {
   numDisks = parseInt(document.getElementById('diskCount').value);
-  if (isNaN(numDisks) || numDisks < 1 || numDisks > n) {
+  if (isNaN(numDisks) || numDisks < 1 || numDisks > 8) {
     alert("Please enter a number between 1 and 8.");
     return;
   }
@@ -61,3 +61,4 @@ function startHanoi() {
   createDisks(numDisks);
   setTimeout(() => hanoi(numDisks, 'A', 'C', 'B'), 500);
 }
+
